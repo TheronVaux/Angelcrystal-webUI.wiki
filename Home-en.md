@@ -66,6 +66,6 @@ Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-nMe
 1. Fork the repository
 2. Create a new Feat_xxx branch
 3. Submit the code
-4. Create a new [pull request](https://github.com/CRGMxhzzzzzz/Angelcrystal-webUI/pulls)
+4. Create a new [pull request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
 5. Join the [café](https://pd.qq.com/s/a6g5xr5bg?b=5) technical exchange
 6. Join the review
