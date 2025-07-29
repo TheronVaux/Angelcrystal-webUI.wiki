@@ -39,7 +39,7 @@
 让Angel Crystal成为网页，让它拥有更多功能，
 让我们坚持下去，成就最美UI！！！
 
-由于原作者学业等一系列原因，她会退网一段时间，接下来的AngelCrystal由CRGMxhzzzzzZ继续维护
+由于原作者学业等一系列原因，她会退网一段时间，接下来的AngelCrystal由TheronVaux继续维护
 
 ----
 
@@ -67,7 +67,7 @@
 1.  Fork 本仓库
 2.  新建 Feat_xxx 分支
 3.  提交代码
-4.  新建 [Pull Request](https://github.com/CRGMxhzzzzzz/Angelcrystal-webUI/pulls)
+4.  新建 [Pull Request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
 5.  提出问题及议题
 6.  加入[咖啡厅](https://pd.qq.com/s/a6g5xr5bg?b=5)技术交流
 
