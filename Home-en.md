@@ -38,7 +38,7 @@ You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn
 
 Let AngelCrystal be a web page,let it have more features,Let us persevere and achieve the most beautiful UI!!
 
-Due to a series of reasons such as the original author's studies, she will withdraw from the network for a while, and the next AngelCrystal will continue to be maintained by CRGMxhzzzzzZ
+Due to a series of reasons such as the original author's studies, she will withdraw from the network for a while, and the next AngelCrystal will continue to be maintained by TheronVaux
 
 ----
 
