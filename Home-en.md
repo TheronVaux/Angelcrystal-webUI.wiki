@@ -46,8 +46,10 @@ Due to a series of reasons such as the original author's studies, she will withd
 
 You'll need a browser and then get the build code.
 
-    Built natively：
-    ACGT　
+    Main：https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main
+    ACGT/AGUI：https://github.com/TheronVaux/Angelcrystal-webUI/tree/fix_ACGT/AGUI
+    Built natively：https://github.com/TheronVaux/Angelcrystal-webUI/tree/33a48a2fc72899ebf94b3c74a9f2faa7a8dbdb2e/HTML/build
+    
 
 Alternatively, you can get the HTML file directly from the Release.
 
@@ -55,7 +57,7 @@ Alternatively, you can get the HTML file directly from the Release.
 
 1. Open it in your browser and experience it immediately
 2. Can be edited using the HTML editor
-3. After modification, you can upload the Release branch
+3. After modification, you can upload 
 
 Tip: You can download it from a [cloud disk](https://www.123865.com/s/YNr5Vv-nMebd)
 
