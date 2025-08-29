@@ -11,7 +11,7 @@ Welcome to Angelcrystal wiki!!!
 ### Link
 
 - AngelCrystal
-[build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/33a48a2fc72899ebf94b3c74a9f2faa7a8dbdb2e/HTML/build)|[Developer](./Developer)
+[build](https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main/HTML/build)|[Developer](./Developer)
 
 - FireTide
 [build](https://github.com/TimonDessauQwQ/FireTide/tree/77617ae38ceaab5cc06c276e808d5e65243cc138/html)|[Developer](https://github.com/TimonDessauQwQ/FireTide/wiki/%E5%BC%80%E5%8F%91%E4%BA%BA%E5%91%98%E5%90%8D%E5%8D%95)
