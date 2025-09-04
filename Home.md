@@ -6,7 +6,7 @@
 欢迎来到Angelcrystal的Wiki
 ### 语言
 
-中文 | [English](./Home-en)
+中文 | [English](./Home-EN)
 
 ### 链接
 
