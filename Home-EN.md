@@ -46,10 +46,7 @@ You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn
 
 You'll need a browser and then get the build code.
 
-    Main：https://github.com/TheronVaux/Angelcrystal-webUI/tree/open_v1_main
-    ACGT/AGUI：https://github.com/TheronVaux/Angelcrystal-webUI/tree/fix_ACGT/AGUI
-    Built natively：https://github.com/TheronVaux/Angelcrystal-webUI/tree/33a48a2fc72899ebf94b3c74a9f2faa7a8dbdb2e/HTML/build
-    
+[Sample code](./code)
 
 Alternatively, you can get the HTML file directly from the Release.
 
