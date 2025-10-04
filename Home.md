@@ -61,29 +61,6 @@
 
 提示：可以用[云盘](https://www.123865.com/s/YNr5Vv-nMebd)下载
 
-### 实例代码
-
-实例：
-
-    函数库ID
-        const defaultFeatures = [
-            { name: "01", link: "javascript:alert('01')" },
-            { name: "咖啡厅链接", link: "https://pd.qq.com/s/a6g5xr5bg?b=5" },
-            { name: "03", link: "javascript:alert('03')" },
-            { name: "GitHub 仓库", link: "https://www.github.com/TheronVaux/Angelcrystal-webUI" },
-            { name: "05", link: "javascript:alert('05')" },
-            { name: "06", link: "javascript:alert('06')" },
-            { name: "07", link: "javascript:alert('07')" },
-            { name: "08", link: "javascript:alert('08')" },
-            { name: "1.5.2网页版", link: "https://play.mc.js.cool/1.5" },
-            { name: "1.8.8网页版", link: "https://play.mc.js.cool/1.8" },
-            { name: "1.12.2网页版", link: "https://play.mc.js.cool/1.12beta" },
-            { name: "日志分析", link: "https://mclo.gs/#info" },
-            { name: "13", link: "javascript:alert('13')" },
-            { name: "14", link: "javascript:alert('14')" },
-            { name: "15", link: "javascript:alert('15')" },
-            { name: "16", link: "javascript:alert('16')" }
-
 ----
 
 ### 参与贡献
