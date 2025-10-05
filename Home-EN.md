@@ -34,12 +34,7 @@ You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn
 
 ### Introduction
 
-> After 2 years, Fire Tide survived the tyranny of Antide and became independent! Maybe there was no need to develop this project, and at first CRGMxhzzzzzZ thought so, and then we found that we had to compromise on some things under the pressure of AntidePD; Together, we worked together to create a FireTide. After this, we also regret that this code was not passed on, so CRGMxhzzzzzZ continued to maintain the branch Angel Crystal
-
->Let AngelCrystal be a web page,let it have more features,Let us persevere and achieve the most beautiful UI!!
-
->Due to a series of reasons such as the original author's studies, she will withdraw from the network for a while, and the next AngelCrystal will continue to be maintained by TheronVaux
-
+> The cause was that I saw a nice UI on a website, and I thought I wanted to create a WebUI that looked equally good, so I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. Later, we had some disagreements, and my friend was kicked out of the development team by the manager CRGMxhzzzzzZ, who also took FireTide. This led to the creation of this new project, Angel Crystal WebUI
 ----
 
 ### Installation tutorial
