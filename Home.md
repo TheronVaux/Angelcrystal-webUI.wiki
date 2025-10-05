@@ -20,13 +20,13 @@
 
 关于FireTide
 --
-虽然这个项目已经不再维护，但你依旧可以访问它，请不要向开发者提及它，谢谢
+虽然这个项目已经不再维护，但你依旧可以访问它，现在可以向TheronVaux开发者提及它
 
 你可以在[云盘](https://www.123865.com/s/YNr5Vv-aHebd)里下载，或者访问项目[存储库](https://github.com/TimonDessauQwQ/FireTide)
 
 关于AngelCrystal
 --
-和原版FireTide差不多，UI标准从QLUI变为ACGT，期待它会变得跟好吧
+和原版FireTide差不多，UI标准从FTPR变为ACUX，期待它会变得跟好吧
 
 还可以访问新[官网](https://AngelCrystal-code.mysxl.cn)查看
 
