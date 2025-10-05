@@ -26,7 +26,7 @@
 
 关于AngelCrystal
 --
-和原版FireTide差不多，UI标准从FTPR变为ACUX，期待它会变得跟好吧
+和原版FireTide一样，UI标准从FTPR变为ACUX，期待它会变得跟好吧
 
 还可以访问新[官网](https://AngelCrystal-code.mysxl.cn)查看
 
