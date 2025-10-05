@@ -34,12 +34,8 @@
 
 ### 介绍
 
->时隔2年，Fire Tide从Antide的暴政中存活并独立！也许这个项目没有开发的必要，起初CRGMxhzzzzzZ也是这么认为的，之后我们发现在AntidePD的威压下我们对于一些事不得不做出妥协；在我们共同协商下，FireTide油然而生。在此之后我们也很遗憾这个代码没有传承下去，所以由CRGMxhzzzzzZ继续维护分支Angel Crystal
-
->让Angel Crystal成为网页，让它拥有更多功能，
-让我们坚持下去，成就最美UI！！！
-
->由于原作者学业等一系列原因，她会退网一段时间，接下来的AngelCrystal由TheronVaux继续维护
+> 起因是我在一个网站看见了一个好看的UI，我想的是我要写一个也很好看的WebUI，后来联系朋友[TimonDessau](https://github.com/TimonDessauQwQ)来一起开发这个项目。
+> 后来在一些方面与朋友起了争执，朋友被管理者CRGMxhzzzzzZ踢出开发组并带走了FireTide，后来就有了这个新项目Angel Crystal WebUI
 
 ----
 
