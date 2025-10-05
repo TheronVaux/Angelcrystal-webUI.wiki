@@ -26,7 +26,7 @@ You can download it from [Cloud Disk](https://www.123865.com/s/YNr5Vv-aHebd) or 
 
 About AngelCrystal
 --
-Similar to the original FireTide, the UI standard has been changed from QLUI to ACGT, and it is expected that it will become better
+Although this project is no longer maintained, you can still access it, and you can now refer to it to the developer TheronVaux
 
 You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
 
