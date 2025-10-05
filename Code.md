@@ -1,5 +1,5 @@
 # Angel Crystal Code
-实列代码
+区分代码
 
 * css
   [style.css](https://github.com/user-attachments/files/22699470/style.css)
@@ -12,6 +12,7 @@
 * html
   [index.html](https://github.com/user-attachments/files/22699497/index.html)
 
-早期文件
+集成代码
+
 * HTML
   [update-preview.html](https://github.com/user-attachments/files/22699506/update-preview.html)
