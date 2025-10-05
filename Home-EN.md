@@ -20,13 +20,13 @@ Welcome to Angelcrystal wiki!!!
 
 About FireTide
 --
-Although the project is no longer maintained, you can still access it, please don't mention it to the developers, thank you
+Although this project is no longer maintained, you can still access it, and you can now refer to it to the developer TheronVaux
 
 You can download it from [Cloud Disk](https://www.123865.com/s/YNr5Vv-aHebd) or visit the project [Repository](https://github.com/TimonDessauQwQ/FireTide)
 
 About AngelCrystal
 --
-Although this project is no longer maintained, you can still access it, and you can now refer to it to the developer TheronVaux
+Like the original FireTide, the UI standard has changed from FTPR to ACUX, hoping it will become better
 
 You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn) to view
 
