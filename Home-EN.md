@@ -35,6 +35,10 @@ You can also visit the new [official website](https://AngelCrystal-code.mysxl.cn
 ### Introduction
 
 > The cause was that I saw a nice UI on a website, and I thought I wanted to create a WebUI that looked equally good, so I contacted my friend [TimonDessau](https://github.com/TimonDessauQwQ) to develop this project together. Later, we had some disagreements, and my friend was kicked out of the development team by the manager CRGMxhzzzzzZ, who also took FireTide. This led to the creation of this new project, Angel Crystal WebUI
+
+### Screenshot
+![IMG_20251007_134833](https://github.com/user-attachments/assets/7572e816-88bf-476f-81ed-74bb9a152773)
+
 ----
 
 ### Installation tutorial
