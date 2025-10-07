@@ -37,6 +37,9 @@
 > 起因是我在一个网站看见了一个好看的UI，我想的是我要写一个也很好看的WebUI，后来联系朋友[TimonDessau](https://github.com/TimonDessauQwQ)来一起开发这个项目。
 > 后来在一些方面与朋友起了争执，朋友被管理者CRGMxhzzzzzZ踢出开发组并带走了FireTide，后来就有了这个新项目Angel Crystal WebUI
 
+### 截图
+![IMG_20251007_134833](https://github.com/user-attachments/assets/0cf4316f-577a-4c8b-8f3f-0bc883c95351)
+
 ----
 
 ### 安装教程
