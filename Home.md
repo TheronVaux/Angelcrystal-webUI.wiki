@@ -68,4 +68,4 @@
 4.  新建 [Pull Request](https://github.com/TheronVaux/Angelcrystal-webUI/pulls)
 5.  提出问题及议题
 6.  加入[咖啡厅](https://qm.qq.com/q/E8br7S2R22)技术交流
-# By LLTHeronVaux.2007
+# By THERON_VAUX
